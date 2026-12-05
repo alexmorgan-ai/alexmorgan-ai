@@ -1,0 +1,14 @@
+### hey, I'm Alex 👋
+
+AI engineer in Tel Aviv. I build things with LLMs and spend too much time thinking about context windows.
+
+- 7 years in ML and LLM systems: churn models and NLP at Brightcore, then LLM pipelines, inference and semantic search at Novalith (we shipped our first RAG product in 2023)
+- these days: community on the [AI/TLDR](https://ai-tldr.dev) team, a weekly digest of AI models, papers and dev tools
+- into: coding agents, context engineering, RAG in production, browser agents, evals
+
+**things I believe this week**
+- a 40-line CLAUDE.md that someone reviews beats a 400-line one nobody reads
+- dedup before rerank
+- if your browser agent doesn't verify a state change, it didn't click
+
+📍 [alexmorgan-ai.github.io](https://alexmorgan-ai.github.io) · [LinkedIn](https://www.linkedin.com/in/alexmorgan-ai) · [X](https://x.com/alexmorgantlv) · [DEV](https://dev.to/alexmorgan_finwriter)
