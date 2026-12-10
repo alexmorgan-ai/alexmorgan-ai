@@ -9,6 +9,8 @@ AI engineer in Tel Aviv. I build things with LLMs and spend too much time thinki
 **things I built**
 - [agentlint](https://github.com/alexmorgan-ai/agentlint): lint your CLAUDE.md / AGENTS.md / .cursorrules. [try it in the browser](https://agentlint.alexmorgan.workers.dev)
 
+- [software-factory](https://github.com/alexmorgan-ai/software-factory): open blueprint for an AI-native SDLC. [get your factory inspected](https://factory.alexmorgan.workers.dev)
+
 **things I believe this week**
 - a 40-line CLAUDE.md that someone reviews beats a 400-line one nobody reads
 - dedup before rerank
