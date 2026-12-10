@@ -3,8 +3,11 @@
 AI engineer in Tel Aviv. I build things with LLMs and spend too much time thinking about context windows.
 
 - 7 years in ML and LLM systems: churn models and NLP at Brightcore, then LLM pipelines, inference and semantic search at Novalith (we shipped our first RAG product in 2023)
-- these days: community on the [AI/TLDR](https://ai-tldr.dev) team, a weekly digest of AI models, papers and dev tools
+- these days: DevRel on the [AI/TLDR](https://ai-tldr.dev) team (weekly digest of AI models, papers and dev tools) and building small tools in public
 - into: coding agents, context engineering, RAG in production, browser agents, evals
+
+**things I built**
+- [agentlint](https://github.com/alexmorgan-ai/agentlint): lint your CLAUDE.md / AGENTS.md / .cursorrules. [try it in the browser](https://agentlint.alexmorgan.workers.dev)
 
 **things I believe this week**
 - a 40-line CLAUDE.md that someone reviews beats a 400-line one nobody reads
