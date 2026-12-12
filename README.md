@@ -1,9 +1,9 @@
 ### hey, I'm Alex 👋
 
-AI engineer in Tel Aviv. I build things with LLMs and spend too much time thinking about context windows.
+AI researcher @ a stealth startup in Tel Aviv (agents, evals, LLM reliability). I build things with LLMs and spend too much time thinking about context windows.
 
 - 7 years in ML and LLM systems: churn models and NLP at Brightcore, then LLM pipelines, inference and semantic search at Novalith (we shipped our first RAG product in 2023)
-- these days: DevRel on the [AI/TLDR](https://ai-tldr.dev) team (weekly digest of AI models, papers and dev tools) and building small tools in public
+- writing about Israeli hi-tech from the inside, and building small open-source tools in public
 - into: coding agents, context engineering, RAG in production, browser agents, evals
 
 **things I built**
