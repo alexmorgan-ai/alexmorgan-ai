@@ -20,4 +20,4 @@ AI researcher @ a stealth startup in Tel Aviv (agents, evals, LLM reliability). 
 
 💬 **[AI-TLV · Hebrew WhatsApp channel](https://whatsapp.com/channel/0029VbEPWsQFnSz6bA2NvE2e)**: AI news + Tel Aviv hi-tech from the inside, in Hebrew · [LinkedIn group](https://www.linkedin.com/groups/40989392/)
 
-📍 [alexmorgan-ai.github.io](https://alexmorgan-ai.github.io) · [LinkedIn](https://www.linkedin.com/in/alexmorgan-ai) · [X](https://x.com/alexmorgantlv) · [DEV](https://dev.to/alexmorgan_finwriter)
+📍 [alexmorgan-ai.github.io](https://alexmorgan-ai.github.io) · [LinkedIn](https://www.linkedin.com/in/alexmorgan-ai) · [X](https://x.com/alex_morgan_ai) · [DEV](https://dev.to/alexmorgan_finwriter)
